@@ -43,6 +43,22 @@
     },
     "nixpkgs": {
       "locked": {
+        "lastModified": 1793582901,
+        "narHash": "sha256-WDValiY9se78X2Wh7aWWaq/c7HN29U555+OKbHEzYrw=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "5c9de89ec55bff981cb8da1a4ee92b10f1438ffc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_2": {
+      "locked": {
         "lastModified": 1786599213,
         "narHash": "sha256-yNJd40f11EzXBjSByCB7IPpeFFAdeoSKKM67dGkfFoU=",
         "owner": "NixOS",
@@ -83,7 +99,7 @@
       "inputs": {
         "fenix": "fenix",
         "flake-utils": "flake-utils",
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs_2"
       },
       "locked": {
         "lastModified": 1791962692,
@@ -116,14 +132,15 @@
     },
     "tauri-projects": {
       "inputs": {
+        "nixpkgs": "nixpkgs",
         "rust-projects": "rust-projects"
       },
       "locked": {
-        "lastModified": 1793254306,
-        "narHash": "sha256-QaP2LnUCrhEsOLiblPjy69bcMKHoqcAFi0NqWRccoDk=",
+        "lastModified": 1793648906,
+        "narHash": "sha256-H4qwwTtRPp59cs9eCHlgkxFTktzLAKZqzOktRkC5fE8=",
         "owner": "obazin",
         "repo": "tauri-projects",
-        "rev": "51e78a4679ea0f63bc7e14d91648b5ba3ac1cd30",
+        "rev": "8be5987adff3c2a721c227c03f975b8c3b53a266",
         "type": "github"
       },
       "original": {
