@@ -5,7 +5,7 @@ description = "Distraction-free writing app for Markdown and plain text, with a 
 authors = ["Olivier Bazin"]
 license = "MIT"
 edition = "2024"
-rust-version = "1.99"
+rust-version = "1.101"
 publish = false
 default-run = "Ernest"
 
